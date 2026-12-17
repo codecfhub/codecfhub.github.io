@@ -1,9 +1,15 @@
 name: Pages
 
+env:
+  TZ: Asia/Shanghai
+
 on:
   push:
     branches:
       - main # default branch
+  schedule:
+    - cron: "5 16 * * *" # 00:05 Asia/Shanghai
+  workflow_dispatch:
 
 jobs:
   build:
