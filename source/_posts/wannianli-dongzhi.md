@@ -20,7 +20,7 @@ cover: images/dongzhi/01_cover.png
 
 ---
 
-## 01 岁时源流
+## <span class="article-section-num">01</span> <span class="article-section-title">岁时源流</span>
 
 > 天时人事日相催，冬至阳生春又来。
 > ——唐·杜甫
@@ -29,7 +29,7 @@ cover: images/dongzhi/01_cover.png
 
 ---
 
-## 02 物候 · 三候
+## <span class="article-section-num">02</span> <span class="article-section-title">物候 · 三候</span>
 
 - **一候 蚯蚓结**：土中的蚯蚓缩成一团。
 - **二候 麋角解**：属阴的麋鹿角开始脱落。
@@ -37,21 +37,21 @@ cover: images/dongzhi/01_cover.png
 
 ---
 
-## 03 民俗之礼
+## <span class="article-section-num">03</span> <span class="article-section-title">民俗之礼</span>
 
 - **吃汤圆 / 饺子**：南方吃汤圆寓意团圆，北方吃饺子防冻耳。
 - **数九**：从冬至开始画“九九消寒图”，期盼春天。
 
 ---
 
-## 04 农家谚语
+## <span class="article-section-num">04</span> <span class="article-section-title">农家谚语</span>
 
 > “冬至大如年。”
 > “吃了冬至面，一天长一线。”
 
 ---
 
-## 05 顺时颐养
+## <span class="article-section-num">05</span> <span class="article-section-title">顺时颐养</span>
 
 > “智者之养生也，必顺四时而适寒暑”
 
@@ -61,7 +61,7 @@ cover: images/dongzhi/01_cover.png
 
 ---
 
-## 06 节气长图 · 长按保存分享
+## <span class="article-section-num">06</span> <span class="article-section-title">节气长图 · 长按保存分享</span>
 
 ![冬至节气长图](/images/dongzhi/02_long.png)
 
@@ -69,7 +69,7 @@ cover: images/dongzhi/01_cover.png
 
 ---
 
-## 07 下载 & 找到我
+## <span class="article-section-num">07</span> <span class="article-section-title">下载 & 找到我</span>
 
 **全能万年历**：看黄历 · 查节气 · 记日程，顺时过好每一天。
 

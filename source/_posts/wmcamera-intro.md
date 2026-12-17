@@ -19,7 +19,7 @@ cover: images/wmcamera/02_cover.png
 
 ---
 
-## 01 打开就能拍：首页两个大按钮
+## <span class="article-section-num">01</span> <span class="article-section-title">打开就能拍：首页两个大按钮</span>
 
 不绕弯子。首页就两张大卡片：「水印相机」直接进相机，「照片加水印」从相册挑一张补水印。下面一排是水印分类入口，再往下是推荐水印、我的相册和灵感图集——想拍、想补、想挑模板，三条路都在首屏摆着。
 
@@ -29,7 +29,7 @@ cover: images/wmcamera/02_cover.png
 
 ---
 
-## 02 真实时间地点，按下快门就合成
+## <span class="article-section-num">02</span> <span class="article-section-title">真实时间地点，按下快门就合成</span>
 
 时间、日期、星期、农历自动取当前时刻，地址来自真实 GPS 定位，按下快门的那一刻水印就和照片合成在一起，导出即成品，不用后期再贴。临时补录也支持：点水印可以改位置、选日期时间。取景框里看到的样子，就是成片的样子。
 
@@ -39,7 +39,7 @@ cover: images/wmcamera/02_cover.png
 
 ---
 
-## 03 69+ 套模板，五大分类各管一摊
+## <span class="article-section-num">03</span> <span class="article-section-title">69+ 套模板，五大分类各管一摊</span>
 
 经典打卡、工作考勤、工程物业、生活记录、节日祝福五大分类，69+ 套模板，每套都有独立底图和配色：上班 / 下班打卡条、工程记录单、节日贺卡、倒计时、锁屏大字……模板上的文案也能改，早安晚安、心情语录、节日祝福随心换。
 
@@ -49,7 +49,7 @@ cover: images/wmcamera/02_cover.png
 
 ---
 
-## 04 拍照中途换水印，还有个「最近」
+## <span class="article-section-num">04</span> <span class="article-section-title">拍照中途换水印，还有个「最近」</span>
 
 点快门旁的水印按钮，模板面板从底部升起，不用退出相机就能换。新增的「最近」页签会记住你最近用过的 10 个水印——天天打卡的人，打开就是昨天那套，一点即用。
 
@@ -59,7 +59,7 @@ cover: images/wmcamera/02_cover.png
 
 ---
 
-## 05 专业相机：比例、分辨率、网格、定时都给你
+## <span class="article-section-num">05</span> <span class="article-section-title">专业相机：比例、分辨率、网格、定时都给你</span>
 
 拍摄设置做成了磨砂九宫格磁贴，一眼看全：照片比例 4:3 / 16:9 / 1:1 / 全屏，分辨率高清 / 标准 / 流畅，构图网格 3×3 / 4×4 / 黄金比例，定时拍摄、连续拍照、保存相册、保存原图、自动分享逐个开关。手势也对齐主流相机：点按对焦测光、长按锁定曝光、捏合变焦加快捷倍率、上滑设置、左右滑动翻转镜头。
 
@@ -69,7 +69,7 @@ cover: images/wmcamera/02_cover.png
 
 ---
 
-## 06 自定义水印：从卡片到图标，完全由你
+## <span class="article-section-num">06</span> <span class="article-section-title">自定义水印：从卡片到图标，完全由你</span>
 
 模板不称心就自己做。新建自定义水印：标题、文案、日期、时间、位置、图标自由组合；7 种摆放位置、5 种卡片样式、主题色与文字颜色、不透明度、圆角、字号全可调，32 个图标任选。顶部实时预览，改一处看一处，所见即所得；做好的水印支持编辑、复制、删除，慢慢攒成属于自己的一套。
 
@@ -79,13 +79,13 @@ cover: images/wmcamera/02_cover.png
 
 ---
 
-## 07 拍过的照片，水印还能换
+## <span class="article-section-num">07</span> <span class="article-section-title">拍过的照片，水印还能换</span>
 
 这是我最想强调的一点：拍照时应用会悄悄留存一张无水印原图。所以已拍的照片想换水印，是基于原图干净替换，不会把旧水印叠在新水印下面。作品存在应用内相册，也可以同时存系统相册和原图；拍完自动分享、连续拍照这些效率开关也都备着。
 
 ---
 
-## 08 下载 & 找到我
+## <span class="article-section-num">08</span> <span class="article-section-title">下载 & 找到我</span>
 
 双端均可下载，App Store / Google Play 搜索「打卡水印相机」或直接点链接：
 

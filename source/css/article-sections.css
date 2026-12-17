@@ -1,0 +1,165 @@
+#article-container.post-content {
+  --article-accent: #f05a1e;
+  --article-rule: #e8e8e8;
+  --article-title: #1a1a1a;
+  --article-text: #333333;
+  --article-muted: #777777;
+}
+
+[data-theme="dark"] #article-container.post-content {
+  --article-accent: #f05a1e;
+  --article-rule: rgba(255, 255, 255, 0.16);
+  --article-title: rgba(255, 255, 255, 0.92);
+  --article-text: rgba(255, 255, 255, 0.78);
+  --article-muted: rgba(255, 255, 255, 0.55);
+}
+
+#article-container.post-content > hr {
+  display: none;
+}
+
+#post #article-container.post-content h2 {
+  display: block;
+  position: relative;
+  margin: clamp(2.8rem, 5vw, 3.8rem) 0 clamp(1.6rem, 3vw, 2rem);
+  padding: 0 0 1.15rem;
+  border: 0;
+  border-bottom: 1px solid var(--article-rule);
+  color: var(--article-title);
+  font-size: clamp(1.4rem, 2.4vw, 1.75rem);
+  line-height: 1.4;
+  text-align: left;
+  letter-spacing: 0;
+}
+
+#post #article-container.post-content h2::before {
+  content: none;
+  display: none;
+}
+
+#post #article-container.post-content h2 .article-section-num {
+  display: block;
+  margin-bottom: 0.24em;
+  color: var(--article-accent);
+  font-size: clamp(2.75rem, 5vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+#post #article-container.post-content h2 .article-section-title {
+  display: block;
+  color: inherit;
+  font-size: inherit;
+  font-weight: 700;
+  line-height: inherit;
+}
+
+#post #article-container.post-content h2 .headerlink {
+  position: absolute;
+  right: 0;
+  bottom: calc(1.15rem + 0.3rem);
+  float: none;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+#post #article-container.post-content h2 .headerlink::before {
+  float: none;
+  font-size: 1.2rem;
+}
+
+#post #article-container.post-content h2:hover .headerlink {
+  opacity: 0.55;
+}
+
+#article-container.post-content > p {
+  margin: 0 0 1.45em;
+  color: var(--article-text);
+  font-size: 1.05rem;
+  line-height: 1.95;
+  letter-spacing: 0.01em;
+}
+
+#article-container.post-content > p > em:only-child {
+  display: block;
+  color: var(--article-muted);
+  font-size: 0.88rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+#article-container.post-content > ul,
+#article-container.post-content > ol {
+  margin-top: 0;
+  margin-bottom: 1.5em;
+  color: var(--article-text);
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+
+#article-container.post-content > ul li,
+#article-container.post-content > ol li {
+  color: var(--article-text);
+}
+
+#article-container.post-content img {
+  border-radius: 14px;
+}
+
+#article-container.post-content > p:has(img) {
+  margin-bottom: 0.7em;
+}
+
+#article-container.post-content > p > a:has(> img) {
+  display: block;
+  line-height: 0;
+}
+
+#article-container.post-content > p img:not(.loaded):not(.error) {
+  width: 1px;
+  height: 1px;
+}
+
+#article-container.post-content > p img.loaded,
+#article-container.post-content > p img.error {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+#article-container.post-content > p img[alt="图标"].loaded,
+#article-container.post-content > p img[alt="图标"].error {
+  width: auto;
+  max-width: 180px;
+}
+
+@media screen and (max-width: 768px) {
+  #post #article-container.post-content h2 {
+    margin: 2.6rem 0 1.5rem;
+    padding-bottom: 1rem;
+    font-size: 1.35rem;
+  }
+
+  #post #article-container.post-content h2 .headerlink {
+    bottom: calc(1rem + 0.25rem);
+  }
+
+  #article-container.post-content > p,
+  #article-container.post-content > ul,
+  #article-container.post-content > ol {
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+
+  #article-container.post-content img {
+    border-radius: 12px;
+  }
+}

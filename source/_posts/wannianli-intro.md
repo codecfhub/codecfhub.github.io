@@ -18,7 +18,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 01 打开就是一张看得懂的月历
+## <span class="article-section-num">01</span> <span class="article-section-title">打开就是一张看得懂的月历</span>
 
 做第一版时我就给自己定了条规矩：信息要够，但绝不啰嗦。打开 App 就是一张干净的月历，公历数字大而清晰，农历、节气、节日、休班用小字标在下方，逢节气节日自动标红。选中任意一天，下方立刻给出那天的黄历摘要——农历、干支、星座、生肖，一屏看全。月历、年历、节气三大入口排在首页卡片里，放假倒计时和倒数日就在首页底部，往下滑一点就是。
 
@@ -28,7 +28,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 02 老黄历：简洁 / 详细双视图
+## <span class="article-section-num">02</span> <span class="article-section-title">老黄历：简洁 / 详细双视图</span>
 
 黄历这块我花了不少心思，做了简洁、详细两种视图：普通人看宜忌，爱好者看干支神煞，各取所需。
 
@@ -43,7 +43,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 03 二十四节气：一节气一传统色，一页百科
+## <span class="article-section-num">03</span> <span class="article-section-title">二十四节气：一节气一传统色，一页百科</span>
 
 这是我最想安利给你的页面。24 个节气排成一张宫格，当前时令自动高亮；点进任意一个节气，是一篇完整的"节气百科"，分「岁时物候」和「时令生活」两大板块。而且每个节气都有自己的专属传统色——立春·黄白游、大雪·深灰、冬至·苍黑……24 套配色，整页跟着节气换装。
 
@@ -58,7 +58,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 04 放假倒计时 & 倒数日：重要的日子自动排好队
+## <span class="article-section-num">04</span> <span class="article-section-title">放假倒计时 & 倒数日：重要的日子自动排好队</span>
 
 不用自己一个个录：周末、元旦、春节……放假倒计时自动算好还有几天；倒数日页会把接下来的节气和节日排好队——大雪 5 天后、冬至 20 天后，清清楚楚。
 
@@ -68,7 +68,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 05 月历壁纸台历 · 年历全年概览
+## <span class="article-section-num">05</span> <span class="article-section-title">月历壁纸台历 · 年历全年概览</span>
 
 月历海报配四季壁纸与磨砂月历卡片，一键保存到相册做壁纸、或直接分享图片；年历把十二个月排成一张长图，全年概览一屏看全，分享送人也体面。
 
@@ -78,7 +78,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 06 五款桌面小组件：不打开 App 也看得到今天
+## <span class="article-section-num">06</span> <span class="article-section-title">五款桌面小组件：不打开 App 也看得到今天</span>
 
 设置里一键添加到桌面，共 5 款：月历、黄历、节气、佛历、道历。浅色 / 深色跟随系统外观自动切换；放桌面过夜，第二天日期自动刷新，不用特意点开 App——这个细节，不少日历 App 都做不好。
 
@@ -88,7 +88,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 07 45 套主题 · 深色模式
+## <span class="article-section-num">07</span> <span class="article-section-title">45 套主题 · 深色模式</span>
 
 经典热门 / 中式典雅 / 高级感 / 治愈系 / 自然系 / 潮流色，六大类共 45 套主题：中国红、远山黛、青花瓷、克莱因蓝、莫兰迪粉……随你挑。浅色 / 深色 / 跟随系统自由切换，深色模式下整张日历沉稳耐看。
 
@@ -98,7 +98,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 08 底部工具栏：三种样式换一种手感
+## <span class="article-section-num">08</span> <span class="article-section-title">底部工具栏：三种样式换一种手感</span>
 
 悬浮磨砂（默认）、悬浮玻璃、经典，三种样式在设置里一键切换。居中紧凑的胶囊造型不挡内容，换一种手感，换一种心情。
 
@@ -108,7 +108,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 09 佛历 / 道历：同一张日历，多两种视角
+## <span class="article-section-num">09</span> <span class="article-section-title">佛历 / 道历：同一张日历，多两种视角</span>
 
 在设置里把「日历」一键切换成佛历或道历，整张月历就换了一套纪年与节日体系：佛历标出月斋、十斋日、六斋日、朔望斋与佛诞；道历标出三会日、三元日、八节日、五腊日、暗戊日。下方摘要同步显示佛历 / 道历纪年，喜欢传统文化的朋友不用再另找 App。
 
@@ -118,7 +118,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 10 地区与语言：繁体与当地假期
+## <span class="article-section-num">10</span> <span class="article-section-title">地区与语言：繁体与当地假期</span>
 
 中国大陆（简体）、台灣、港澳、新加坡、馬來西亞（繁體）五个地区可选。切换地区即切换界面文字与当地公共假期，桌面图标与名称同步简繁——港澳台新马的朋友也能顺手用。
 
@@ -128,7 +128,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 11 本次更新 v4.3：只挑你看得见的变化说
+## <span class="article-section-num">11</span> <span class="article-section-title">本次更新 v4.3：只挑你看得见的变化说</span>
 
 前面是它一直以来的样子，最后说说这次更新带来的几个新变化：
 
@@ -144,7 +144,7 @@ cover: images/wannianli/02_cover.png
 
 ---
 
-## 12 下载 & 找到我
+## <span class="article-section-num">12</span> <span class="article-section-title">下载 & 找到我</span>
 
 App Store / 各大安卓应用商店搜索「**万年历**」即可下载：
 
