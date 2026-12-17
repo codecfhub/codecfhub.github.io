@@ -15,7 +15,7 @@ cover: images/wannianli-500/01_cover.png
 
 5.0 里它改名叫「日程」。不是换个名字——是倒数日只能等，而日程能循环、能排班、能提醒。版本号跳到 5.0，改动其实就一句话：从「等日子」变成「安排日子」。这次更新的大部分功能，都是围着这一个变化转的。
 
-## 01 倒数日，长成了日程
+## <span class="article-section-num">01</span> <span class="article-section-title">倒数日，长成了日程</span>
 
 打开日程页，置顶的还是那张元旦倒数卡：16 天后，2027.1.1。但往下翻，东西变了。
 
@@ -27,7 +27,7 @@ cover: images/wannianli-500/01_cover.png
 
 ![日程页：置顶倒数卡与循环记录](/images/wannianli-500/03_schedule.png)
 
-## 02 节气页：打开就是当前节气
+## <span class="article-section-num">02</span> <span class="article-section-title">节气页：打开就是当前节气</span>
 
 节气从首页的一张卡片，独立成了一整页。二十四节气按季节分组，每个节气配传统物色和专属图标：大雪是灰蓝的雪点，冬至是玄色的月。
 
@@ -35,7 +35,7 @@ cover: images/wannianli-500/01_cover.png
 
 ![节气页：当前时令大雪高亮](/images/wannianli-500/04_jieqi.png)
 
-## 03 首页与小组件：一眼看今天
+## <span class="article-section-num">03</span> <span class="article-section-title">首页与小组件：一眼看今天</span>
 
 首页第二行换成了带插画背景的入口砖，月历、年历、节气三卡统一规格；月相图标模式换上暖金月面，圆缺一眼可辨。倒数日加了快捷入口行，顶栏空白处点一下回顶部。
 
@@ -43,26 +43,27 @@ cover: images/wannianli-500/01_cover.png
 
 ![首页：月历格、入口砖与今日黄历](/images/wannianli-500/02_home.png)
 
-## 04 大屏、繁中，以及海报年历
+## <span class="article-section-num">04</span> <span class="article-section-title">大屏、繁中，以及海报年历</span>
 
 折叠屏展开后是双栏：左栏复用首页那张日历卡，右栏黄历整卡滚动，不再是两半割裂的页面。繁中本地化同步上线，港澳台与新马的当地假期各自独立，简繁切换不用重设区域。
 
 月历海报支持上传自己的背景图：拍的一张雪景、孩子的一张画，都能做成当月海报，存相册、分享、设壁纸一条链路走完。年历可以切年份，翻明年后年都行，节假日休班一眼看全。
 
-## 05 顺手修掉的老问题
+## <span class="article-section-num">05</span> <span class="article-section-title">顺手修掉的老问题</span>
 
 农历闰月的显示边界、提醒跨天重排、底栏跨页跳转串页、首页卡片边距统一 20pt。都是不显眼但天天碰得到的地方，列在这里算是个交代。
 
-## 06 下载 & 找到我
+## <span class="article-section-num">06</span> <span class="article-section-title">下载 & 找到我</span>
 
 收费版是一次买断、无广告；免费版功能相同，含广告。Android 走 Google Play。三端下载二维码和地址在文末。
 
 提建议、报问题我都看：官方 QQ 群 1026060215，抖音号 78928317723，公众号「码达APP」同步更新动态。
 
 用得顺手，点个赞和在看就是对我最大的鼓励。我们评论区见～
+
 ---
 
-## 07 下载二维码 & 地址
+## <span class="article-section-num">07</span> <span class="article-section-title">下载二维码 & 地址</span>
 
 <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin:18px 0 10px;">
   <div style="width:180px;text-align:center;">
